@@ -17,7 +17,7 @@ A API fornece dados de filmes, cinemas, sessões e produtos; permite cadastro,
 login e logout; consulta disponibilidade e reserva assentos; registra pedidos
 e histórico por usuário; calcula os valores no servidor e simula pagamentos
 por Pix, cartão ou dinheiro. A senha é armazenada como hash e os endpoints
-protegidos recebem um token Bearer.
+protegidos recebem um token Bearer
 
 Os dados são mantidos temporariamente em listas e dicionários Python. **Não há
 banco de dados nesta etapa.** Usuários, reservas, pedidos e assentos comprados
